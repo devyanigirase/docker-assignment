@@ -11,3 +11,4 @@
 7. Practiced scaling services using Docker Compose.
 8. Executed commands like docker ps, docker images, and docker-compose up.
 9. Understood containerization and service communication.
+# docker-assignment
